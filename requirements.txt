@@ -1,0 +1,7 @@
+pickle
+scikit-learn
+tensorflow
+keras
+streamlit
+numpy
+pandas
